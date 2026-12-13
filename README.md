@@ -1,17 +1,18 @@
-#  Hi, I'm Rey
-Backend-Focused Developer  
+#  Wazzzuppp
+Laravel Fanatic Developer
 ## Tech Stack
-- PHP (Laravel)
+- Laravel PHP
+- PHP
 - MySQL
-- JS (Vue / Ts)
 - HTML
 - CSS
-  
-## Contact
 
-- Open to internships / collaboration
+## Currently Absorbing
+- Laravel Rust
+- Rust
+- Laravel Go
+## Contact
 - reymartinagluya8@gmail.com
 
 ##  Fun Fact
-
-Fact na fact
+Yes, I do vibe.
